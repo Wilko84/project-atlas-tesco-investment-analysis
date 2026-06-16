@@ -1,0 +1,41 @@
+PROJECT ATLAS - PHASE 1 HANDOVER
+
+Current Phase:
+Phase 1 - Setup
+
+Status:
+Complete
+
+Completed:
+
+* Installed Python 3.13.14
+* Verified pip 26.1.2
+* Installed Visual Studio Code
+* Installed the Microsoft Python extension
+* Created the full Project Atlas folder structure
+* Created and successfully ran the first Python script
+* Confirmed understanding of the print instruction
+
+Files Created:
+
+* 01_Python_Scripts/first_script.py
+* 07_Documentation/handover_phase_01.txt
+
+Skills Learned:
+
+* How to verify Python and pip
+* How to open a project folder in VS Code
+* How to create and save a Python file
+* How to run a Python script
+* How print(), quotation marks and strings work
+
+Known Issues:
+
+* Windows recognises Python using the py command rather than python
+* This does not prevent Project Atlas from working
+
+Next Phase:
+Phase 2 - Python Foundations
+
+Exact Next Action:
+Begin Phase 2 by learning how Python stores information using variables.

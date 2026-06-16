@@ -1,0 +1,133 @@
+PROJECT ATLAS - PHASE 4 HANDOVER
+
+CURRENT PHASE
+Phase 4 - Return Analysis
+
+STATUS
+Complete
+
+OBJECTIVE
+Create a Python script that loads Tesco PLC historical price data, calculates
+daily returns, annualised return/risk measures, cumulative investment value,
+drawdowns, and saves the processed outputs as CSV, Excel, and chart files.
+
+INPUT FILE USED
+- 02_Raw_Data/tesco_price_data_raw.csv
+
+SCRIPT CREATED
+- 01_Python_Scripts/return_analysis.py
+
+FILES CREATED
+- 03_Processed_Data/tesco_return_analysis.csv
+- 03_Processed_Data/tesco_return_analysis.xlsx
+- 03_Processed_Data/tesco_investment_value_chart.png
+- 03_Processed_Data/tesco_drawdown_chart.png
+- 07_Documentation/handover_phase_04.txt
+
+PACKAGES USED
+- pandas
+- matplotlib
+- openpyxl
+- os
+
+KEY CALCULATIONS COMPLETED
+- Converted Date column to datetime.
+- Set Date as the DataFrame index.
+- Calculated daily returns using adjusted closing prices.
+- Removed the first missing return value.
+- Calculated average daily return.
+- Calculated daily volatility.
+- Annualised average return using 252 trading days.
+- Annualised volatility using the square-root-of-time rule.
+- Calculated total compounded return.
+- Calculated annual compounded return.
+- Identified best and worst daily returns.
+- Identified best and worst return dates.
+- Counted positive, negative, and zero-return days.
+- Calculated positive, negative, and zero-return percentages.
+- Created cumulative return series.
+- Created hypothetical £100 investment value series.
+- Calculated running peak.
+- Calculated drawdown.
+- Calculated maximum drawdown.
+- Identified maximum drawdown date.
+- Saved processed CSV and Excel files.
+- Created investment value and drawdown charts.
+- Checked all final output files exist.
+
+VERIFIED RESULTS
+- Average daily return: 0.0654%
+- Daily volatility: 1.2838%
+- Annual average return: 16.47%
+- Annual volatility: 20.38%
+- Total return: 105.37%
+- Annual compounded return: 15.47%
+- Best daily return: 5.95%
+- Best return date: 2021-10-06
+- Worst daily return: -8.69%
+- Worst return date: 2025-03-14
+- Positive-return days: 669
+- Negative-return days: 575
+- Zero-return days: 17
+- Positive-day percentage: 53.05%
+- Negative-day percentage: 45.60%
+- Zero-return percentage: 1.35%
+- Final £100 investment value: approximately £205.37
+- Previous running peak near end of sample: approximately £216.78
+- Maximum drawdown: -34.34%
+- Maximum drawdown date: 2022-10-12
+
+PYTHON SKILLS LEARNED
+- Importing pandas, matplotlib, and os.
+- Reading CSV files with pd.read_csv().
+- Converting text dates with pd.to_datetime().
+- Setting a DataFrame index with .set_index().
+- Calculating percentage changes with .pct_change().
+- Removing missing values with .dropna().
+- Calculating mean, standard deviation, maximum, and minimum values.
+- Formatting decimals as percentages using f-strings.
+- Annualising returns and volatility.
+- Using len() to count rows.
+- Using .prod() and .cumprod() for compounded returns.
+- Using .cummax() to calculate running peaks.
+- Using .idxmax() and .idxmin() to find dates of extreme values.
+- Creating new DataFrame columns.
+- Saving CSV files with .to_csv().
+- Saving Excel files with .to_excel().
+- Creating charts with matplotlib.
+- Saving charts with plt.savefig().
+- Checking file existence with os.path.exists().
+- Using a for loop to check multiple output files.
+
+FINAL FILE CHECKS
+All required output files returned True:
+- 03_Processed_Data/tesco_return_analysis.csv
+- 03_Processed_Data/tesco_return_analysis.xlsx
+- 03_Processed_Data/tesco_investment_value_chart.png
+- 03_Processed_Data/tesco_drawdown_chart.png
+
+KNOWN ISSUES AND NOTES
+- Tesco prices from Yahoo Finance are shown in pence rather than pounds.
+- Adjusted Close was used for returns because it accounts for dividends and corporate actions.
+- The annual average return is arithmetic and differs from the annual compounded return.
+- Volatility was annualised using the square-root-of-time rule.
+- Maximum drawdown measures the largest fall from a previous peak.
+- Matplotlib had to be installed before chart creation worked.
+- No unresolved errors remain.
+
+CURRENT PROJECT STATUS
+Phase 4 is complete.
+
+NEXT PHASE
+Phase 5 - Visual Analysis and Reporting
+
+NEXT TASK
+Use the processed return-analysis data to create cleaner visual outputs and
+begin building a structured investment analysis report/dashboard for Tesco.
+
+NEXT CHAT PROMPT
+Continue Project Atlas from the Phase 4 handover.
+
+Begin Phase 5: Visual Analysis and Reporting. Assume I am still a Python
+beginner. Teach one step at a time, explain every new line in plain English,
+and wait for me to run and verify each step before continuing.

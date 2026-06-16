@@ -1,0 +1,15 @@
+Metric,Raw Value,Formatted Value
+Tesco Total Return,1.0536519758864031,105.37%
+FTSE 100 Total Return,0.44177034281969707,44.18%
+Tesco Annual Compounded Return,0.15466446724591854,15.47%
+FTSE 100 Annual Compounded Return,0.07585567727454334,7.59%
+Tesco Annual Volatility,0.20379226787414,20.38%
+FTSE 100 Annual Volatility,0.12660274470349264,12.66%
+Volatility Ratio,1.609698655044387,1.6097
+Tesco Beta vs FTSE 100,0.5679928372400508,0.568
+Tesco-FTSE Correlation,0.35285662658666284,0.3529
+Annual Active Return,0.08353086221624609,8.35%
+Annual Tracking Error,0.19837256711282553,19.84%
+Information Ratio,0.4210807140925763,0.4211
+Tesco Return-to-Volatility Ratio,0.7589319695948312,0.7589
+FTSE 100 Return-to-Volatility Ratio,0.5991629759070356,0.5992

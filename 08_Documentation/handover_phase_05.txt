@@ -1,0 +1,123 @@
+PROJECT ATLAS - PHASE 5 HANDOVER
+
+CURRENT PHASE
+Phase 5 - Visual Analysis and Reporting
+
+STATUS
+Complete
+
+OBJECTIVE
+Use the processed Tesco PLC return-analysis data from Phase 4 to create cleaner visual outputs, summary metrics, an enhanced dataset, and early report drafts for a structured investment analysis project.
+
+INPUT FILE USED
+
+* 03_Processed_Data/tesco_return_analysis.csv
+
+SCRIPT CREATED
+
+* 01_Python_Scripts/visual_analysis_reporting.py
+
+FILES CREATED
+
+* 04_Visual_Outputs/tesco_clean_investment_value_chart.png
+* 04_Visual_Outputs/tesco_clean_drawdown_chart.png
+* 04_Visual_Outputs/tesco_daily_returns_distribution.png
+* 04_Visual_Outputs/tesco_rolling_volatility_chart.png
+* 04_Visual_Outputs/tesco_summary_metrics.csv
+* 04_Visual_Outputs/tesco_phase5_enhanced_data.csv
+* 05_Reports/tesco_investment_report_draft.txt
+* 05_Reports/tesco_investment_report_draft.md
+* 07_Documentation/handover_phase_05.txt
+
+PACKAGES USED
+
+* pandas
+* matplotlib
+* os
+
+KEY CALCULATIONS AND OUTPUTS COMPLETED
+
+* Loaded the processed Tesco return-analysis dataset.
+* Converted the Date column back into datetime format.
+* Set Date as the DataFrame index.
+* Created a new output folder for Phase 5 visuals.
+* Created a clean hypothetical £100 investment value chart.
+* Created a clean drawdown chart.
+* Created a daily returns distribution histogram.
+* Created a 30-day rolling annualised volatility calculation.
+* Created a rolling volatility chart.
+* Created a summary metrics table.
+* Saved the summary metrics as a CSV file.
+* Saved an enhanced Phase 5 dataset including the rolling volatility column.
+* Created a report folder.
+* Created an automated TXT investment report draft.
+* Created an automated Markdown investment report draft.
+* Created a final file checklist to verify all Phase 5 outputs.
+* Created the Phase 5 handover documentation file.
+
+VERIFIED RESULTS
+
+* Average daily return: 0.0654%
+* Daily volatility: 1.2838%
+* Annual average return: 16.47%
+* Annual volatility: 20.38%
+* Total return: 105.37%
+* Annual compounded return: 15.47%
+* Best daily return: 5.95%
+* Worst daily return: -8.69%
+* Final £100 investment value: £205.37
+* Maximum drawdown: -34.34%
+
+FINAL FILE CHECKS
+All required Phase 5 output files returned True:
+
+* 04_Visual_Outputs/tesco_clean_investment_value_chart.png
+* 04_Visual_Outputs/tesco_clean_drawdown_chart.png
+* 04_Visual_Outputs/tesco_daily_returns_distribution.png
+* 04_Visual_Outputs/tesco_rolling_volatility_chart.png
+* 04_Visual_Outputs/tesco_summary_metrics.csv
+* 04_Visual_Outputs/tesco_phase5_enhanced_data.csv
+* 05_Reports/tesco_investment_report_draft.txt
+* 05_Reports/tesco_investment_report_draft.md
+* 07_Documentation/handover_phase_05.txt
+
+PYTHON SKILLS LEARNED
+
+* Creating folders with os.makedirs().
+* Checking whether folders and files exist with os.path.exists().
+* Creating cleaner line charts with matplotlib.
+* Creating histograms with plt.hist().
+* Adding chart titles, axis labels, gridlines, and layout adjustments.
+* Saving high-resolution chart files with plt.savefig().
+* Closing charts with plt.close().
+* Creating rolling calculations with .rolling().std().
+* Annualising rolling volatility using the square-root-of-time rule.
+* Creating summary tables with pd.DataFrame().
+* Saving DataFrames to CSV files with .to_csv().
+* Writing automated TXT and Markdown reports with open() and file.write().
+* Using f-strings to insert calculated values into report text.
+* Creating and checking a list of output files with a for loop.
+
+KNOWN ISSUES AND NOTES
+
+* Tesco price data from Yahoo Finance is shown in pence rather than pounds.
+* Adjusted Close was used for returns because it accounts for dividends and corporate actions.
+* Annual average return is arithmetic and differs from annual compounded return.
+* Volatility was annualised using 252 trading days.
+* Rolling volatility was calculated using a 30-trading-day rolling window.
+* Maximum drawdown measures the largest fall from a previous peak.
+* No unresolved errors remain.
+
+CURRENT PROJECT STATUS
+Phase 5 is complete.
+
+NEXT PHASE
+Phase 6 - Investment Interpretation and Dashboard Improvement
+
+NEXT TASK
+Improve the written investment interpretation, refine the dashboard/report structure, and begin turning the analysis into a more professional portfolio-style investment project.
+
+NEXT CHAT PROMPT
+Continue Project Atlas from the Phase 5 handover.
+
+Begin Phase 6: Investment Interpretation and Dashboard Improvement. Assume I am still a Python beginner. Teach one step at a time, explain every new line in plain English, and wait for me to run and verify each step before continuing.

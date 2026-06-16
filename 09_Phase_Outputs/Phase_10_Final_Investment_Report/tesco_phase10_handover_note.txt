@@ -1,0 +1,31 @@
+PROJECT ATLAS - PHASE 10 HANDOVER NOTE
+
+PHASE COMPLETED
+Phase 10 - Final Investment Report and Project Storyline
+
+PURPOSE
+Create a professional final investment report and project storyline that summarises Tesco's standalone performance, benchmark comparison, risk-adjusted performance, and downside-risk assessment.
+
+SCRIPT USED
+01_Python_Scripts/final_investment_report_storyline.py
+
+OUTPUT FOLDER CREATED
+10_Phase10_Final_Investment_Report
+
+OUTPUT FILES CREATED
+1. 10_Phase10_Final_Investment_Report/tesco_final_executive_summary.txt
+2. 10_Phase10_Final_Investment_Report/tesco_final_investment_report.md
+3. 10_Phase10_Final_Investment_Report/tesco_project_storyline_for_github.md
+4. 10_Phase10_Final_Investment_Report/tesco_phase10_handover_note.txt
+5. 10_Phase10_Final_Investment_Report/tesco_phase10_file_checklist.csv
+
+KEY CONCLUSION
+Tesco strongly outperformed the FTSE 100 over the sample period. Tesco generated a total return of 105.37% compared with 44.18% for the FTSE 100. Tesco also achieved a stronger annual compounded return, return-to-volatility ratio, and Sortino-style ratio.
+
+However, Tesco's outperformance came with higher volatility, higher downside volatility, greater active risk, and a deeper maximum drawdown. The final investment judgement is that Tesco's outperformance was meaningful and risk-compensated, but not low-risk.
+
+IMPORTANT FOLDER STRUCTURE NOTE
+Do not rename existing folders yet. Folder cleanup should be left until the final project structure and GitHub refactor phase.
+
+NEXT RECOMMENDED PHASE
+Phase 11 - Final Project Structure, GitHub Refactor, and Portfolio Presentation

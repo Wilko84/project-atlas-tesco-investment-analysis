@@ -1,0 +1,66 @@
+
+PROJECT ATLAS - PHASE 8 HANDOVER NOTE
+
+PHASE COMPLETED
+Phase 8 - Risk-Adjusted Performance Analysis
+
+PURPOSE
+Assess whether Tesco's outperformance versus the FTSE 100 was achieved with acceptable risk.
+
+INPUT FILE USED
+07_Phase7_Benchmark_Comparison/tesco_vs_ftse100_comparison_data.csv
+
+OUTPUT FOLDER CREATED
+08_Phase8_Risk_Adjusted_Performance_Analysis
+
+OUTPUT FILES CREATED
+1. 08_Phase8_Risk_Adjusted_Performance_Analysis\tesco_phase8_risk_adjusted_summary.csv
+2. 08_Phase8_Risk_Adjusted_Performance_Analysis\tesco_phase8_formatted_summary.csv
+3. 08_Phase8_Risk_Adjusted_Performance_Analysis\tesco_phase8_risk_adjusted_interpretation.txt
+4. 08_Phase8_Risk_Adjusted_Performance_Analysis\tesco_vs_ftse100_return_volatility_comparison.png
+5. 08_Phase8_Risk_Adjusted_Performance_Analysis\tesco_vs_ftse100_beta_scatter_chart.png
+6. 08_Phase8_Risk_Adjusted_Performance_Analysis\tesco_phase8_file_checklist.csv
+
+KEY RESULTS
+Period analysed: 2021-06-14 to 2026-06-11
+Matched trading days: 1261
+
+Tesco total return: 105.37%
+FTSE 100 total return: 44.18%
+
+Tesco annual compounded return: 15.47%
+FTSE 100 annual compounded return: 7.59%
+
+Tesco annual volatility: 20.38%
+FTSE 100 annual volatility: 12.66%
+Volatility ratio: 1.61
+
+Tesco beta vs FTSE 100: 0.57
+Tesco-FTSE correlation: 0.35
+
+Annual active return: 8.35%
+Annual tracking error: 19.84%
+Information ratio: 0.42
+
+Tesco return-to-volatility ratio: 0.76
+FTSE 100 return-to-volatility ratio: 0.60
+
+INTERPRETATION
+Tesco outperformed the FTSE 100 in absolute return terms and also achieved a stronger basic return-to-volatility ratio. However, Tesco was more volatile than the benchmark, with annual volatility of 20.38% compared with 12.66% for the FTSE 100. Tesco's beta of 0.57 and correlation of 0.35 suggest that its risk was not mainly explained by broad FTSE 100 market movements. The information ratio of 0.42 indicates positive benchmark-relative performance, but with meaningful active risk.
+
+STATUS
+Phase 8 is complete.
+
+NEXT RECOMMENDED PHASE
+Phase 9 - Drawdown and Downside Risk Analysis
+
+POSSIBLE PHASE 9 TASKS
+- Calculate Tesco and FTSE 100 drawdowns
+- Compare maximum drawdown
+- Create drawdown charts
+- Calculate downside volatility
+- Calculate Sortino-style risk-adjusted performance
+- Create written downside-risk interpretation
+
+IMPORTANT FOLDER STRUCTURE NOTE
+Do not rename existing folders yet. Folder cleanup should be left until the final project structure and GitHub refactor phase.

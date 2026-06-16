@@ -1,0 +1,58 @@
+PROJECT ATLAS - PHASE 9 HANDOVER NOTE
+
+PHASE COMPLETED
+Phase 9 - Drawdown and Downside Risk Analysis
+
+PURPOSE
+Assess whether Tesco's outperformance versus the FTSE 100 was achieved with acceptable downside risk.
+
+SCRIPT USED
+01_Python_Scripts/risk_drawdown_downside_analysis.py
+
+INPUT FILE USED
+07_Phase7_Benchmark_Comparison/tesco_vs_ftse100_comparison_data.csv
+
+OUTPUT FOLDER CREATED
+09_Phase9_Drawdown_and_Downside_Risk_Analysis
+
+OUTPUT FILES CREATED
+1. 09_Phase9_Drawdown_and_Downside_Risk_Analysis/tesco_vs_ftse100_drawdown_comparison.png
+2. 09_Phase9_Drawdown_and_Downside_Risk_Analysis/tesco_phase9_downside_risk_summary.csv
+3. 09_Phase9_Drawdown_and_Downside_Risk_Analysis/tesco_phase9_formatted_summary.csv
+4. 09_Phase9_Drawdown_and_Downside_Risk_Analysis/tesco_phase9_drawdown_data.csv
+5. 09_Phase9_Drawdown_and_Downside_Risk_Analysis/tesco_phase9_downside_risk_interpretation.txt
+6. 09_Phase9_Drawdown_and_Downside_Risk_Analysis/tesco_phase9_file_checklist.csv
+
+KEY RESULTS
+Period analysed: 2021-06-14 to 2026-06-11
+Matched trading days: 1,261
+
+Tesco total return: 105.37%
+FTSE 100 total return: 44.18%
+
+Tesco annual compounded return: 15.47%
+FTSE 100 annual compounded return: 7.59%
+
+Tesco maximum drawdown: -34.34%
+Tesco maximum drawdown date: 2022-10-12
+
+FTSE 100 maximum drawdown: -13.43%
+FTSE 100 maximum drawdown date: 2025-04-09
+
+Tesco annual downside volatility: 14.55%
+FTSE 100 annual downside volatility: 9.22%
+
+Tesco Sortino-style ratio: 1.06
+FTSE 100 Sortino-style ratio: 0.82
+
+INTERPRETATION
+Tesco had meaningfully higher downside risk and a much deeper maximum drawdown than the FTSE 100. However, Tesco's stronger compounded return produced a higher Sortino-style ratio, meaning the additional downside risk was compensated by stronger long-term performance over the sample period.
+
+STATUS
+Phase 9 is complete.
+
+NEXT RECOMMENDED PHASE
+Phase 10 - Final Investment Report and Project Storyline
+
+IMPORTANT FOLDER STRUCTURE NOTE
+Do not rename existing folders yet. Folder cleanup should be left until the final project structure and GitHub refactor phase.

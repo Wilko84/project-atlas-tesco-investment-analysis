@@ -1,0 +1,11 @@
+PROJECT ATLAS - FINAL EXECUTIVE SUMMARY
+
+This project analysed Tesco PLC's share price performance against the FTSE 100 over the period from 2021-06-14 to 2026-06-11, using 1261 matched trading days.
+
+Tesco produced a total return of 105.37%, compared with 44.18% for the FTSE 100. On an annual compounded basis, Tesco returned 15.47% per year, while the FTSE 100 returned 7.59% per year.
+
+The analysis shows that Tesco materially outperformed the FTSE 100 in absolute return terms. However, this stronger return was accompanied by higher volatility and greater downside risk. Tesco's annual volatility was 20.38%, compared with 12.66% for the FTSE 100. Tesco also experienced a much deeper maximum drawdown of -34.34% on 2022-10-12, compared with the FTSE 100's maximum drawdown of -13.43% on 2025-04-09.
+
+Despite this higher risk, Tesco's stronger compounded return produced better risk-adjusted and downside-adjusted outcomes over the sample period. Tesco achieved a return-to-volatility ratio of 0.76, compared with 0.60 for the FTSE 100. Tesco's Sortino-style ratio was also higher at 1.06, compared with 0.82 for the FTSE 100.
+
+Overall, the project concludes that Tesco's outperformance was meaningful and was compensated by stronger long-term returns, but it was not low-risk outperformance. Investors would have needed to tolerate materially higher volatility, stock-specific risk, and deeper drawdowns to benefit from Tesco's superior performance.

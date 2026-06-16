@@ -1,0 +1,43 @@
+PROJECT ATLAS - GITHUB UPLOAD CHECKLIST
+
+BEFORE UPLOADING TO GITHUB
+
+[ ] Open the project folder and review all files manually.
+[ ] Confirm there are no API keys, passwords, tokens, or credentials.
+[ ] Confirm raw data is public or allowed to be shared.
+[ ] Confirm README.md displays correctly.
+[ ] Confirm .gitignore is included.
+[ ] Confirm Python scripts compile successfully.
+[ ] Confirm key input/output paths exist.
+[ ] Decide whether handover notes should be included publicly or kept local.
+[ ] Decide whether file checklists should be included publicly or kept local.
+
+RECOMMENDED FILES/FOLDERS TO INCLUDE
+
+- README.md
+- .gitignore
+- 01_Python_Scripts/
+- 03_Processed_Data/
+- 04_Excel_Models/
+- 05_Visual_Outputs/
+- 06_Dashboards/
+- 07_Reports/
+- 08_Documentation/
+- 09_Phase_Outputs/
+- 10_Portfolio_GitHub/
+
+REVIEW BEFORE INCLUDING
+
+- 02_Raw_Data/
+- Any files containing downloaded market data
+- Any handover notes
+- Any audit/checklist files
+
+DO NOT INCLUDE
+
+- __pycache__/
+- .venv/
+- credentials
+- API keys
+- personal files
+- local backup folders

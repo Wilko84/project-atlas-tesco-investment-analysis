@@ -1,0 +1,111 @@
+PROJECT ATLAS - PHASE 6 HANDOVER
+
+CURRENT PHASE
+Phase 6 - Investment Interpretation and Dashboard Improvement
+
+STATUS
+Complete
+
+OBJECTIVE
+Improve the written investment interpretation, refine the dashboard/report structure, and begin turning the Tesco PLC return analysis into a more professional portfolio-style investment project.
+
+INPUT FILES USED
+
+* 04_Visual_Outputs/tesco_phase5_enhanced_data.csv
+* 04_Visual_Outputs/tesco_summary_metrics.csv
+
+SCRIPT CREATED
+
+* 01_Python_Scripts/investment_interpretation_dashboard.py
+
+FILES CREATED
+
+* 06_Phase6_Investment_Interpretation/tesco_investment_interpretation_statements.csv
+* 06_Phase6_Investment_Interpretation/tesco_investment_interpretation_summary.txt
+* 06_Phase6_Investment_Interpretation/tesco_dashboard_summary_table.csv
+* 06_Phase6_Investment_Interpretation/tesco_professional_investment_conclusion.txt
+* 06_Phase6_Investment_Interpretation/tesco_professional_investment_conclusion.md
+* 06_Phase6_Investment_Interpretation/tesco_phase6_file_checklist.csv
+* 06_Phase6_Investment_Interpretation/tesco_github_project_summary.md
+* 07_Documentation/handover_phase_06.txt
+
+PACKAGES USED
+
+* pandas
+* os
+
+KEY OUTPUTS COMPLETED
+
+* Loaded the Phase 5 enhanced Tesco dataset.
+* Loaded the Phase 5 summary metrics table.
+* Created a dedicated Phase 6 output folder.
+* Converted the summary metrics table into a Python dictionary.
+* Stored key investment metrics in separate variables.
+* Created professional investment interpretation statements.
+* Saved investment interpretation statements as CSV and TXT files.
+* Created a dashboard-style summary table.
+* Saved the dashboard summary table as a CSV file.
+* Created a professional written investment conclusion.
+* Saved the professional investment conclusion as TXT and Markdown files.
+* Created a Phase 6 file checklist.
+* Saved the Phase 6 checklist as a CSV file.
+* Created a GitHub-style project summary.
+* Saved the GitHub-style project summary as a Markdown file.
+* Created the Phase 6 handover documentation file.
+
+VERIFIED RESULTS
+
+* Average daily return: 0.0654%
+* Daily volatility: 1.2838%
+* Annual average return: 16.47%
+* Annual volatility: 20.38%
+* Total return: 105.37%
+* Annual compounded return: 15.47%
+* Best daily return: 5.95%
+* Worst daily return: -8.69%
+* Maximum drawdown: -34.34%
+* Final £100 investment value: £205.37
+
+FINAL FILE CHECKS
+
+All required Phase 6 files were checked using os.path.exists() and returned True.
+
+PYTHON SKILLS LEARNED
+
+* Loading multiple CSV files into pandas.
+* Converting a DataFrame into a dictionary using dict() and zip().
+* Extracting values from a dictionary using metric names.
+* Creating structured interpretation tables using lists of dictionaries.
+* Creating dashboard-style summary tables.
+* Saving pandas DataFrames as CSV files.
+* Writing longer TXT and Markdown files with open() and file.write().
+* Using f-strings to insert calculated values into written analysis.
+* Creating file paths with os.path.join().
+* Checking whether files exist with os.path.exists().
+* Creating a final project handover file.
+
+KNOWN ISSUES AND NOTES
+
+* Tesco price data from Yahoo Finance is shown in pence rather than pounds.
+* Adjusted Close was used for returns because it accounts for dividends and corporate actions.
+* Annual average return is arithmetic and differs from annual compounded return.
+* Volatility was annualised using 252 trading days.
+* Rolling volatility was calculated using a 30-trading-day rolling window.
+* Maximum drawdown measures the largest fall from a previous peak.
+* The analysis is historical and price-based.
+* The project is not yet a full investment recommendation because it does not include fundamental valuation, competitor benchmarking, macroeconomic analysis, or forward-looking forecasts.
+* No unresolved Python errors remain.
+
+CURRENT PROJECT STATUS
+Phase 6 is complete.
+
+NEXT PHASE
+Phase 7 - Benchmark Comparison and Relative Performance Analysis
+
+NEXT TASK
+Compare Tesco PLC's performance against a relevant benchmark, such as the FTSE 100, to assess whether Tesco outperformed or underperformed the wider UK equity market.
+
+NEXT CHAT PROMPT
+Continue Project Atlas from the Phase 6 handover.
+
+Begin Phase 7: Benchmark Comparison and Relative Performance Analysis. Assume I am still a Python beginner. Teach one step at a time, explain every new line in plain English, and wait for me to run and verify each step before continuing.

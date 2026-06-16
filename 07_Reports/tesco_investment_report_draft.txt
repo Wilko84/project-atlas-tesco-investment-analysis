@@ -1,0 +1,23 @@
+Tesco PLC Investment Analysis Report
+====================================
+
+1. Overview
+This report analyses Tesco PLC's historical share price performance using adjusted closing price data.
+The analysis focuses on return, risk, investment value, drawdown, and rolling volatility.
+
+2. Return Performance
+The hypothetical £100 investment increased to £205.37.
+The total return over the sample period was 105.37%.
+The annual compounded return was 15.47%.
+
+3. Risk Analysis
+The annualised volatility was 20.38%.
+The maximum drawdown was -34.34%.
+This means the investment experienced a significant fall from a previous peak during the sample period.
+
+4. Initial Interpretation
+Tesco delivered a positive overall return across the sample period, but the investment also experienced meaningful downside risk.
+The drawdown and rolling volatility charts should be used alongside the return chart to assess whether the return was achieved with acceptable risk.
+
+5. Next Steps
+The next stage is to improve the report structure, add chart references, and develop a clearer investment interpretation.

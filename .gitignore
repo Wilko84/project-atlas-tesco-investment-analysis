@@ -1,0 +1,34 @@
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Environment variables and credentials
+.env
+*.key
+credentials.json
+token.json
+
+# Large or temporary files
+*.tmp
+*.log
+
+# Local backup folders
+*Backup*/
+
+# Local Project Atlas audit/refactor files
+11_Phase11_GitHub_Refactor_and_Portfolio_Presentation/
+01_Python_Scripts/project_privacy_scan_phase11.py
+01_Python_Scripts/*phase11.py

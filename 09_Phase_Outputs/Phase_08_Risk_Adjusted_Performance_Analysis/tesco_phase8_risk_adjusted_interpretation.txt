@@ -1,0 +1,20 @@
+
+Phase 8 - Risk-Adjusted Performance Analysis
+
+Period analysed: 2021-06-14 to 2026-06-11
+Number of matched trading days: 1261
+
+1. Absolute performance
+Tesco generated a total return of 105.37%, compared with 44.18% for the FTSE 100. On an annual compounded basis, Tesco returned 15.47%, compared with 7.59% for the benchmark.
+
+2. Volatility and risk
+Tesco's annual volatility was 20.38%, compared with 12.66% for the FTSE 100. This means Tesco was approximately 1.61 times as volatile as the benchmark.
+
+3. Market sensitivity
+Tesco's beta against the FTSE 100 was 0.57, with a correlation of 0.35. This suggests Tesco was not strongly driven by broad market movements, despite having higher total volatility.
+
+4. Benchmark-relative performance
+Tesco's annual active return was 8.35%, with annual tracking error of 19.84%. The information ratio was 0.42, indicating positive benchmark-relative performance, but with meaningful active risk.
+
+5. Overall conclusion
+Tesco's outperformance appears acceptable on a basic risk-adjusted basis. Although Tesco was more volatile than the FTSE 100, it delivered a higher annual compounded return and a stronger return-to-volatility ratio. The beta below 1 and moderate correlation suggest that much of Tesco's risk was stock-specific rather than purely market-driven.

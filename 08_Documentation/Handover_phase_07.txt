@@ -1,0 +1,121 @@
+
+PROJECT ATLAS - PHASE 7 HANDOVER
+
+CURRENT PHASE
+Phase 7 - Benchmark Comparison and Relative Performance Analysis
+
+STATUS
+Complete
+
+OBJECTIVE
+Compare Tesco PLC's historical share price performance against a relevant UK equity market benchmark, the FTSE 100, to assess whether Tesco outperformed or underperformed the wider market.
+
+INPUT FILES USED
+
+* 05_Visual_Outputs/tesco_phase5_enhanced_data.csv
+
+SCRIPT CREATED
+
+* 01_Python_Scripts/benchmark_comparison_analysis.py
+
+FILES CREATED
+
+* 09_Phase_Outputs/Phase_07_Benchmark_Comparison/tesco_vs_ftse100_comparison_data.csv
+* 09_Phase_Outputs/Phase_07_Benchmark_Comparison/tesco_vs_ftse100_benchmark_summary.csv
+* 09_Phase_Outputs/Phase_07_Benchmark_Comparison/tesco_vs_ftse100_normalised_performance.png
+* 09_Phase_Outputs/Phase_07_Benchmark_Comparison/tesco_vs_ftse100_relative_outperformance.png
+* 09_Phase_Outputs/Phase_07_Benchmark_Comparison/tesco_vs_ftse100_benchmark_interpretation.txt
+* 09_Phase_Outputs/Phase_07_Benchmark_Comparison/tesco_phase7_file_checklist.csv
+* 08_Documentation/handover_phase_07.txt
+
+PACKAGES USED
+
+* pandas
+* os
+* yfinance
+* matplotlib.pyplot
+
+KEY OUTPUTS COMPLETED
+
+* Loaded the Phase 5 enhanced Tesco dataset.
+* Converted the Tesco Date column into datetime format.
+* Identified the Tesco analysis period.
+* Downloaded FTSE 100 data from Yahoo Finance using the ticker ^FTSE.
+* Cleaned the FTSE 100 Yahoo Finance column structure.
+* Calculated FTSE 100 daily returns.
+* Calculated FTSE 100 cumulative returns.
+* Created a normalised £100 FTSE 100 investment value.
+* Created a smaller Tesco return comparison table.
+* Merged Tesco and FTSE 100 data using the Date column.
+* Created fair normalised £100 investment values for both Tesco and the FTSE 100.
+* Calculated Tesco's value difference versus the FTSE 100.
+* Calculated Tesco's relative outperformance versus the FTSE 100.
+* Created a benchmark comparison summary table.
+* Saved the full comparison dataset as CSV.
+* Saved the benchmark summary table as CSV.
+* Created and saved a normalised performance chart.
+* Created and saved a relative outperformance chart.
+* Created and saved a written benchmark interpretation.
+* Created and saved a Phase 7 file checklist.
+
+VERIFIED RESULTS
+
+* Matched trading days: 1261
+* Comparison start date: 2021-06-14
+* Comparison end date: 2026-06-11
+* Tesco final £100 value: £205.23
+* FTSE 100 final £100 value: £144.18
+* Tesco total return: 105.23%
+* FTSE 100 total return: 44.18%
+* Final value difference: £61.06
+* Tesco relative outperformance: 42.35%
+* Tesco annual compounded return: 15.49%
+* FTSE 100 annual compounded return: 7.61%
+
+FINAL FILE CHECKS
+
+All required Phase 7 files were checked using os.path.exists() and returned True.
+
+PYTHON SKILLS LEARNED
+
+* Downloading benchmark data using yfinance.
+* Handling Yahoo Finance MultiIndex columns.
+* Flattening multi-level column names.
+* Resetting a DataFrame index.
+* Calculating benchmark daily returns with pct_change().
+* Filling missing values with fillna().
+* Calculating cumulative returns using cumprod().
+* Merging two datasets using pd.merge().
+* Creating normalised investment values.
+* Calculating relative outperformance.
+* Creating benchmark summary tables.
+* Saving CSV files.
+* Creating line charts with matplotlib.
+* Adding chart titles, labels, legends, grids, and horizontal reference lines.
+* Formatting chart axes as percentages.
+* Saving charts as PNG files.
+* Creating project handover documentation with f-strings.
+
+KNOWN ISSUES AND NOTES
+
+* Tesco price data from Yahoo Finance is shown in pence rather than pounds.
+* The FTSE 100 was used as the benchmark because Tesco is a UK-listed large-cap equity.
+* Both Tesco and FTSE 100 values were normalised to £100 from the first shared trading date to make the comparison fair.
+* The benchmark comparison is historical and price-based.
+* The result does not prove Tesco is currently undervalued.
+* The project is still not a full investment recommendation because it does not yet include fundamental valuation, competitor analysis, macroeconomic analysis, or forward-looking forecasts.
+* No unresolved Python errors remain.
+
+CURRENT PROJECT STATUS
+Phase 7 is complete.
+
+NEXT PHASE
+Phase 8 - Risk-Adjusted Performance Analysis
+
+NEXT TASK
+Assess whether Tesco's outperformance versus the FTSE 100 was achieved with acceptable risk by calculating additional performance measures such as volatility comparison, beta, correlation, tracking difference, and potentially risk-adjusted return metrics.
+
+NEXT CHAT PROMPT
+Continue Project Atlas from the Phase 7 handover.
+
+Begin Phase 8: Risk-Adjusted Performance Analysis. Assume I am still a Python beginner. Teach one step at a time, explain every new line in plain English, and wait for me to run and verify each step before continuing.

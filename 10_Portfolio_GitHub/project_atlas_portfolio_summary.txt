@@ -1,0 +1,31 @@
+PROJECT ATLAS - PORTFOLIO PROJECT SUMMARY
+
+Project Atlas is a Python-based investment analysis project evaluating Tesco PLC's share price performance against the FTSE 100 from 2021 to 2026.
+
+The project uses pandas and matplotlib to calculate daily returns, cumulative returns, benchmark-relative performance, volatility, beta, correlation, tracking error, information ratio, maximum drawdown, downside volatility, and a Sortino-style ratio.
+
+The final analysis found that Tesco generated a total return of 105.37%, compared with 44.18% for the FTSE 100. Tesco also produced a stronger annual compounded return and stronger downside-adjusted performance, although this came with higher volatility and a deeper maximum drawdown.
+
+The project demonstrates practical skills in Python, financial analysis, data cleaning, investment interpretation, benchmark comparison, risk analysis, visual reporting, and professional project documentation.
+
+CV BULLET VERSION
+
+- Built Project Atlas, a Python-based Tesco PLC investment analysis project using pandas and matplotlib to compare Tesco's performance against the FTSE 100 across 1,261 matched trading days.
+- Calculated total return, annual compounded return, volatility, beta, correlation, tracking error, information ratio, maximum drawdown, downside volatility, and a Sortino-style ratio.
+- Produced a final investment report showing Tesco outperformed the FTSE 100 but required investors to tolerate higher volatility, deeper drawdowns, and greater stock-specific risk.
+
+LINKEDIN / APPLICATION VERSION
+
+I built Project Atlas, a Python-based investment analysis project assessing Tesco PLC's performance against the FTSE 100. The project uses pandas and matplotlib to calculate return, benchmark, and risk metrics including annual compounded return, volatility, beta, correlation, tracking error, information ratio, maximum drawdown, downside volatility, and a Sortino-style ratio. The final conclusion was that Tesco strongly outperformed the FTSE 100 over the sample period, but this outperformance was achieved with higher volatility and deeper drawdowns.
+
+SKILLS SHOWN
+
+- Python
+- pandas
+- matplotlib
+- Financial return analysis
+- Benchmark comparison
+- Risk-adjusted performance analysis
+- Drawdown analysis
+- Investment reporting
+- GitHub-ready project organisation

@@ -1,0 +1,42 @@
+PROJECT ATLAS - FINAL GITHUB UPLOAD INSTRUCTIONS
+
+CURRENT STATUS
+Project Atlas has passed the final GitHub readiness review.
+
+BEFORE UPLOAD
+1. Open the project folder manually.
+2. Check that README.md displays correctly.
+3. Check that .gitignore is present.
+4. Review 02_Raw_Data before uploading to make sure the data is public and allowed to be shared.
+5. Do not upload personal files, credentials, API keys, or local backup folders.
+6. Python __pycache__ files should be ignored automatically by .gitignore.
+
+RECOMMENDED GITHUB REPOSITORY NAME
+project-atlas-tesco-investment-analysis
+
+RECOMMENDED GITHUB DESCRIPTION
+Python-based investment analysis project comparing Tesco PLC against the FTSE 100 using return, benchmark, volatility, drawdown, and risk-adjusted performance metrics.
+
+RECOMMENDED TOPICS
+- python
+- finance
+- investment-analysis
+- pandas
+- matplotlib
+- risk-analysis
+- portfolio-project
+
+OPTIONAL GIT COMMANDS
+
+Run these from the main Project Atlas folder only if you are ready to upload:
+
+git init
+git add .
+git commit -m "Initial Project Atlas portfolio commit"
+git branch -M main
+git remote add origin YOUR_GITHUB_REPOSITORY_URL
+git push -u origin main
+
+IMPORTANT
+Replace YOUR_GITHUB_REPOSITORY_URL with the actual repository URL from GitHub.
+Do not run the upload commands until you have manually reviewed the files.

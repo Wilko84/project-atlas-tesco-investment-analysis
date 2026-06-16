@@ -1,0 +1,30 @@
+PROJECT ATLAS - PHASE 9 DRAWDOWN AND DOWNSIDE RISK INTERPRETATION
+
+Period analysed:
+2021-06-14 to 2026-06-11
+
+Matched trading days:
+1,261
+
+Purpose:
+This phase assesses whether Tesco's outperformance versus the FTSE 100 was achieved with acceptable downside risk. The analysis focuses on maximum drawdown, annual downside volatility, and a Sortino-style risk-adjusted performance measure.
+
+Key findings:
+
+1. Total return and annual compounded return
+Tesco generated a total return of 105.37%, compared with 44.18% for the FTSE 100. On an annual compounded basis, Tesco returned 15.47%, compared with 7.59% for the benchmark. This confirms that Tesco substantially outperformed the FTSE 100 over the full analysis period.
+
+2. Maximum drawdown
+Tesco's maximum drawdown was -34.34%, occurring on 2022-10-12. The FTSE 100's maximum drawdown was -13.43%, occurring on 2025-04-09. Tesco therefore experienced a deeper peak-to-trough fall than the benchmark, with its maximum drawdown being 20.91% worse in absolute terms.
+
+3. Downside volatility
+Tesco's annual downside volatility was 14.55%, compared with 9.22% for the FTSE 100. This means Tesco had higher negative-return risk than the benchmark. Tesco's downside volatility was approximately 1.58 times the FTSE 100's downside volatility.
+
+4. Sortino-style risk-adjusted performance
+Tesco's Sortino-style ratio was 1.06, compared with 0.82 for the FTSE 100. This suggests that, despite higher downside volatility and a deeper maximum drawdown, Tesco generated stronger return per unit of downside risk than the benchmark.
+
+Overall interpretation:
+Tesco's outperformance was not achieved without risk. The stock suffered a substantially deeper maximum drawdown than the FTSE 100 and also had higher annual downside volatility. However, Tesco's stronger annual compounded return meant that it still achieved a higher Sortino-style ratio than the benchmark. Therefore, Tesco's downside risk was meaningful, but the additional downside exposure was compensated by superior long-term performance over the period analysed.
+
+Investment conclusion:
+From a downside-risk perspective, Tesco appears to have been a higher-risk but higher-reward investment relative to the FTSE 100. The main weakness is the deeper maximum drawdown, which would have been important for risk-averse investors. However, the stronger Sortino-style ratio indicates that Tesco's return performance was strong enough to justify the additional downside risk over the sample period.

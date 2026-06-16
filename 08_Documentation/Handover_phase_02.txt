@@ -1,0 +1,75 @@
+PROJECT ATLAS - PHASE 2 HANDOVER
+
+Current Phase:
+Phase 2 - Python Foundations
+
+Status:
+Complete
+
+Completed:
+
+* Learned how Python variables store references to values
+* Used strings, integers and floats
+* Performed calculations using multiplication and division
+* Used formatted strings to display financial values
+* Created and updated lists
+* Selected list items using zero-based indexing
+* Used a for loop to process each peer company
+* Created a reusable investment-value function
+* Used return to send a calculated result back
+* Imported and used Python's statistics module
+* Installed and imported pandas
+* Created a pandas DataFrame
+* Selected DataFrame columns
+* Calculated averages using mean()
+* Created a new calculated column
+* Filtered rows using a condition
+* Read and corrected indentation errors
+
+Files Created or Updated:
+
+* 01_Python_Scripts/first_script.py
+* 07_Documentation/handover_phase_02.txt
+
+Package Installed:
+
+* pandas 3.0.3
+
+Key Skills Learned:
+
+* Variables and data types
+* Calculations
+* Lists and indexing
+* For loops
+* Functions, parameters and return
+* Imports and packages
+* Basic pandas DataFrames
+* Selecting, calculating, creating and filtering data
+* Reading simple Python error messages
+* Correct code indentation
+
+Understanding Check:
+
+* A variable is a name that refers to a stored value
+* Python list positions begin at zero
+* return sends a function's result back to the calling code
+* A DataFrame is a table organised into rows and columns
+
+Known Issues:
+
+* Windows recognises Python using the py command
+* A pandas installation PATH warning appeared, but it does not prevent Project Atlas from working
+* No unresolved Python errors remain
+
+Next Phase:
+Phase 3 - Stock Price Downloader
+
+Phase 3 Objective:
+Download historical Tesco PLC share-price data using ticker TSCO.L and save the raw data correctly.
+
+Exact Next Action:
+Create 01_Python_Scripts/stock_downloader.py and begin by importing pandas and the package required to download historical market data.
+
+Next Chat Prompt:
+Continue Project Atlas from the Phase 2 handover. Begin Phase 3: Stock Price Downloader. Assume I am still a Python beginner. Teach one step at a time, explain every new line in plain English, and wait for me to run and verify each step before continuing. First, help me create stock_downloader.py to download historical Tesco PLC (TSCO.L) share-price data.
+
