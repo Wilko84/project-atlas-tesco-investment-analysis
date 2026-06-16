@@ -64,7 +64,6 @@ Project Atlas/
 |-- 08_Documentation/
 |-- 09_Phase_Outputs/
 |-- 10_Portfolio_GitHub/
-|-- 11_Phase11_GitHub_Refactor_and_Portfolio_Presentation/
 ```
 
 ## Key Python Scripts
